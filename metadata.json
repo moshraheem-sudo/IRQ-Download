@@ -1,0 +1,6 @@
+{
+  "name": "IRQ Browser",
+  "description": "Specialized Android browser for YouTube navigation, video link detection, metadata preview, and future IRQ Download integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

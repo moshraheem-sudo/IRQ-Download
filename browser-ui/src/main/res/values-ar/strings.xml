@@ -1,0 +1,113 @@
+<resources>
+    <string name="address_bar_placeholder">ابحث في يوتيوب أو أدخل رابطاً</string>
+    <string name="address_bar_cd">شريط العنوان والبحث</string>
+    <string name="security_secure_cd">اتصال HTTPS آمن</string>
+    <string name="security_insecure_cd">اتصال غير مشفر أو غير موثوق</string>
+    <string name="clear_input_cd">مسح النص</string>
+    <string name="bookmark_add_cd">إضافة إلى المفضلة</string>
+    <string name="bookmark_remove_cd">إزالة من المفضلة</string>
+    <string name="open_custom_tabs_cd">فتح في Chrome Custom Tabs</string>
+    <string name="nav_back_cd">رجوع</string>
+    <string name="nav_forward_cd">تقدم</string>
+    <string name="nav_refresh_cd">تحديث</string>
+    <string name="nav_stop_cd">إيقاف التحميل</string>
+    <string name="nav_home_cd">الرئيسية في يوتيوب</string>
+    <string name="nav_library_cd">السجل والمفضلة</string>
+    <string name="nav_settings_cd">الإعدادات وجسر الربط</string>
+
+    <string name="video_detected_fab">تم اكتشاف فيديو</string>
+    <string name="video_type_watch">فيديو</string>
+    <string name="video_type_shorts">شورتس</string>
+    <string name="video_type_live">بث مباشر</string>
+    <string name="video_type_short_link">youtu.be</string>
+    <string name="video_type_embed">تضمين</string>
+
+    <string name="sheet_video_details_title">فيديو يوتيوب مكتشف</string>
+    <string name="sheet_video_loading">جاري جلب بيانات الفيديو الرسمية…</string>
+    <string name="sheet_video_unavailable">تعذر جلب البيانات العامة لهذا الفيديو (قد يكون خاصاً أو مقيداً).</string>
+    <string name="sheet_video_id_label">معرّف الفيديو</string>
+    <string name="sheet_canonical_url_label">الرابط الموحّد</string>
+    <string name="sheet_tracking_stripped">تمت إزالة %1$d من معاملات التتبع</string>
+    <string name="action_copy_link">نسخ الرابط</string>
+    <string name="action_share_link">مشاركة</string>
+    <string name="action_send_to_bridge">إرسال إلى IRQ Download</string>
+    <string name="action_open_custom_tabs">Custom Tabs</string>
+    <string name="action_retry">إعادة المحاولة</string>
+    <string name="action_dismiss">إغلاق</string>
+    <string name="action_go_home">رئيسية يوتيوب</string>
+
+    <string name="auth_banner_title">تسجيل الدخول الرسمي عبر Google</string>
+    <string name="auth_banner_subtitle">سجّل الدخول بأمان عبر Chrome Custom Tabs أو عبر جلسة GeckoView المعزولة. لا يتم اعتراض كلمات المرور إطلاقاً.</string>
+    <string name="auth_signin_button">تسجيل الدخول عبر Custom Tabs</string>
+    <string name="import_from_custom_tab">استيراد إلى IRQ Browser</string>
+
+    <string name="library_title">المكتبة</string>
+    <string name="tab_history">سجل التصفح</string>
+    <string name="tab_bookmarks">المفضلة</string>
+    <string name="search_library_hint">تصفية حسب العنوان أو الرابط…</string>
+    <string name="empty_history">لا يوجد سجل تصفح بعد. افتح يوتيوب للبدء.</string>
+    <string name="empty_bookmarks">لا توجد روابط مفضلة بعد. اضغط على أيقونة الحفظ في شريط العنوان.</string>
+    <string name="action_clear_history">مسح السجل</string>
+    <string name="delete_item_cd">حذف العنصر</string>
+
+    <string name="settings_title">الإعدادات وجسر الربط</string>
+    <string name="tab_settings">الإعدادات</string>
+    <string name="tab_bridge_queue">قائمة الربط</string>
+    <string name="settings_theme_label">المظهر</string>
+    <string name="theme_system">النظام</string>
+    <string name="theme_light">نهاري</string>
+    <string name="theme_dark">ليلي</string>
+    <string name="settings_language_label">اللغة</string>
+    <string name="lang_system">النظام</string>
+    <string name="lang_arabic">العربية</string>
+    <string name="lang_english">English</string>
+    <string name="settings_youtube_entry_label">واجهة يوتيوب</string>
+    <string name="entry_mobile">الهاتف (m.youtube.com)</string>
+    <string name="entry_desktop">سطح المكتب (www.youtube.com)</string>
+    <string name="settings_privacy_title">الأمان والخصوصية</string>
+    <string name="settings_privacy_body">يتم التحقق الصارم من شهادات SSL/TLS. تبقى ملفات تعريف الارتباط معزولة داخل GeckoView ولا تُرسل أبداً إلى محركات التنزيل.</string>
+    <string name="action_clear_session_data">مسح بيانات الجلسة وملفات الارتباط</string>
+    <string name="empty_bridge_queue">لم يتم إرسال أي روابط إلى جسر IRQ Download بعد.</string>
+    <string name="action_clear_bridge_queue">مسح القائمة</string>
+    <string name="bridge_privacy_badge">رابط نظيف • دون Cookies أو Tokens</string>
+
+    <string name="error_network_title">مشكلة في الاتصال</string>
+    <string name="error_security_title">تم حظر شهادة أمان غير صالحة</string>
+    <string name="error_engine_title">تنبيه محرك التصفح</string>
+    <string name="error_playback_title">تعذر تشغيل الفيديو</string>
+    <string name="direct_download_title">تنزيل ملف مباشر</string>
+    <string name="direct_download_message">هل تريد تنزيل %1$s بأمان عبر مدير التنزيلات دون إرسال بيانات جلستك؟</string>
+    <string name="action_download_now">تنزيل</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="exit_fullscreen">إنهاء ملء الشاشة</string>
+    <string name="engine_initializing_title">جاري تجهيز متصفح IRQ Browser</string>
+    <string name="engine_initializing_subtitle">يتم الآن تشغيل محرك GeckoView وتحميل يوتيوب الرسمي…</string>
+
+    <string name="action_paste_cd">لصق الرابط وفتحه</string>
+    <string name="quick_home">الرئيسية</string>
+    <string name="quick_shorts">شورتس</string>
+    <string name="quick_trending">الرائج</string>
+    <string name="quick_music">موسيقى</string>
+    <string name="quick_live">مباشر</string>
+    <string name="quick_subscriptions">الاشتراكات</string>
+
+    <string name="video_detected_download_cta">تحميل • %1$s</string>
+    <string name="quality_section_title">اختر جودة وصيغة التحميل</string>
+    <string name="quality_best_label">تلقائي (الأفضل)</string>
+    <string name="quality_best_desc">حتى 4K • MP4</string>
+    <string name="quality_1080p_label">1080p فائق الدقة</string>
+    <string name="quality_1080p_desc">وضوح عالٍ • MP4</string>
+    <string name="quality_720p_label">720p عالي</string>
+    <string name="quality_720p_desc">متوازن وسريع • MP4</string>
+    <string name="quality_480p_label">480p متوسط</string>
+    <string name="quality_480p_desc">حجم خفيف • MP4</string>
+    <string name="quality_360p_label">360p اقتصادي</string>
+    <string name="quality_360p_desc">توفير البيانات • MP4</string>
+    <string name="quality_audio_label">صوت فقط</string>
+    <string name="quality_audio_desc">موسيقى / بودكاست • M4A</string>
+    <string name="action_download_with_quality">إرسال للتحميل • %1$s</string>
+
+    <string name="settings_default_quality_label">جودة التحميل الافتراضية</string>
+    <string name="settings_quick_bar_label">شريط اختصارات يوتيوب السريعة</string>
+    <string name="action_resend_bridge">إعادة الإرسال</string>
+</resources>

@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">IRQ Browser</string>
+    <string name="msg_link_copied">تم نسخ الرابط النظيف إلى الحافظة</string>
+    <string name="msg_bridge_sent">تم الإرسال إلى IRQ Download</string>
+    <string name="msg_bridge_queued">تم الحفظ في قائمة الربط بأمان (دون ملفات ارتباط)</string>
+    <string name="msg_session_cleared">تم مسح جلسة التصفح وملفات الارتباط</string>
+    <string name="msg_direct_download_started">جاري تنزيل %1$s…</string>
+    <string name="msg_share_chooser_title">مشاركة فيديو يوتيوب</string>
+    <string name="msg_imported_from_custom_tab">تم استيراد الرابط من Custom Tabs</string>
+    <string name="msg_clipboard_empty">الحافظة فارغة</string>
+</resources>

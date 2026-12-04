@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">IRQ Browser</string>
+    <string name="msg_link_copied">Clean link copied to clipboard</string>
+    <string name="msg_bridge_sent">Sent to IRQ Download</string>
+    <string name="msg_bridge_queued">Queued safely for IRQ Download (no cookies/tokens)</string>
+    <string name="msg_session_cleared">Browser session and site data cleared</string>
+    <string name="msg_direct_download_started">Downloading %1$s…</string>
+    <string name="msg_share_chooser_title">Share YouTube video</string>
+    <string name="msg_imported_from_custom_tab">Imported link from Custom Tabs</string>
+    <string name="msg_clipboard_empty">Clipboard is empty</string>
+</resources>
